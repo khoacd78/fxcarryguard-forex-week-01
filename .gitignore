@@ -1,0 +1,10 @@
+# Ignore runtime state, local secrets, logs, and Python cache
+.env
+*.secret
+*.key
+__pycache__/
+*.pyc
+bot_state.json
+bot_state.json.tmp
+bot.log
+bot.err.log
